@@ -1,3 +1,5 @@
+<p align="right"><a href="https://mprantikk.github.io/"><img src=".github/mp-mark.svg" alt="MP logo, Masud Parvej" height="36"></a></p>
+
 # Airflow ELT Pipeline
 
 [![CI](https://github.com/mprantikk/airflow-elt-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/mprantikk/airflow-elt-pipeline/actions/workflows/ci.yml)
